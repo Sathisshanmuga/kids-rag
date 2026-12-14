@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.pytest_cache/
+chroma-db/
+homework/pdf/
+homework/md/
+.DS_Store
+.idea/

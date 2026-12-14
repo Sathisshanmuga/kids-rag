@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Homework</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<main>
+    <h1>Homework</h1>
+    <p><a href="/">Ask your notes</a></p>
+    <p id="progress"></p>
+    <h2 id="title">Loading...</h2>
+    <p id="question" style="white-space: pre-line;"></p>
+    <textarea id="answer" rows="3" placeholder="Type your answer"></textarea>
+    <button id="checkBtn" onclick="checkAnswer()">Check my answer</button>
+    <p id="feedback" style="white-space: pre-line;"></p>
+    <button id="prevBtn" onclick="move(-1)">Previous</button>
+    <button id="nextBtn" onclick="move(1)">Next</button>
+</main>
+<script src="/static/homework.js"></script>
+</body>
+</html>

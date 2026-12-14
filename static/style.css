@@ -1,0 +1,25 @@
+body { font-family: sans-serif; max-width: 700px; margin: 60px auto; padding: 0 20px; font-size: 18px; }
+h1 { font-size: 32px; }
+input { width: 70%; padding: 12px; font-size: 18px; border-radius: 8px; border: 1px solid #ccc; }
+button { padding: 12px 20px; font-size: 18px; border-radius: 8px; border: none; background: #2563eb; color: white; cursor: pointer; }
+button:disabled { background: #93c5fd; }
+#answer { margin-top: 24px; line-height: 1.6; }
+#sources { margin-top: 16px; color: #555; font-size: 15px; }
+
+textarea {
+  width: 100%;
+  font-size: 1.1rem;
+  padding: 0.6rem;
+  box-sizing: border-box;
+}
+
+#feedback.correct {
+  color: #137333;
+  font-weight: bold;
+}
+
+#feedback.not-yet {
+  color: #b06000;
+  font-weight: bold;
+}
+
