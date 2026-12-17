@@ -16,25 +16,33 @@ no internet, no external APIs.
 
 1. Install Ollama (https://ollama.com), then pull the models:
 
-    ollama pull qwen3:8b
-    ollama pull nomic-embed-text
-    ollama pull qwen2.5vl:7b
-    ollama serve
+   ```bash
+   ollama pull qwen3:8b
+   ollama pull nomic-embed-text
+   ollama pull qwen2.5vl:7b
+   ollama serve
+   ```
 
 2. Clone this repo, create the environment, install dependencies:
 
-    git clone <repo-url>
-    cd kids-rag
-    python3 -m venv .venv
-    .venv/bin/pip install -r requirements.txt
+   ```bash
+   git clone https://github.com/Sathisshanmuga/kids-rag.git
+   cd kids-rag
+   python3 -m venv .venv
+   .venv/bin/pip install -r requirements.txt
+   ```
 
 3. Build the notes index (reads `knowledge-base/*.md`):
 
-    .venv/bin/python -m main.main
+   ```bash
+   .venv/bin/python -m main.main
+   ```
 
 4. Run the app and open http://127.0.0.1:8000
 
-    make run
+   ```bash
+   make run
+   ```
 
 ## Homework mode
 
@@ -42,13 +50,15 @@ no internet, no external APIs.
 2. Convert it to Markdown (vision transcription + shared-context
    expansion, fully local):
 
-    .venv/bin/python -c "
-    from pathlib import Path
-    from main.homework_convert import convert_homework
-    convert_homework(
-        Path('homework/pdf/today.pdf'),
-        Path('homework/md/2026-12-14.md'),
-    )"
+   ```bash
+   .venv/bin/python -c "
+   from pathlib import Path
+   from main.homework_convert import convert_homework
+   convert_homework(
+       Path('homework/pdf/today.pdf'),
+       Path('homework/md/2026-12-14.md'),
+   )"
+   ```
 
 3. Review the Markdown quickly — diagram problems (shapes, digit
    boxes, patterns) may need a manual fix.
@@ -57,9 +67,11 @@ no internet, no external APIs.
 
 ## Tests
 
-    make test-unit         # fast, no Ollama needed
-    make test-integration  # real Ollama + ChromaDB, needs ollama serve
-    make clean test        # clean caches, unit first, then integration
+```bash
+make test-unit         # fast, no Ollama needed
+make test-integration  # real Ollama + ChromaDB, needs ollama serve
+make clean test        # clean caches, unit first, then integration
+```
 
 ## How answer checking works
 
@@ -77,3 +89,7 @@ final answer.
   `ollama ps` shows what is loaded.
 - Conversion loops: every model call is token-capped
   (`num_predict`) and prints progress per page.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
